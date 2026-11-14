@@ -3,29 +3,29 @@ const projectSections = [
   {
     id: 'bachelors',
     title: 'Bachelor\'s',
-    description: 'University-issued projects created to learn and practise standard data science techniques.',
+    description: 'University-issued projects created to learn and practise data science and AI engineering.',
     projects: [
       {
         number: '01',
+        title: 'Thesis',
+        description: 'Research on the difference in performance of language-based models trained on synthetic data vs. on real world data. This project is where I have learned the most and it is the biggest contribution that I have personally given to the field.',
+        tags: ['Featured', 'NLP', 'Modular AI pipeline', 'In progress'],
+        repository: 'https://github.com/williamplancke/bachelor-thesis-lab'
+      },
+      {
+        number: '02',
+        title: 'CV Convertor',
+        description: 'End-to-end pipeline to convert CVs into a standardised format.',
+        tags: ['NLP', 'Applied AI', 'In progress'],
+        repository: 'https://github.com/JWJ-Projects/Axxes-cv-convertor'
+      },
+      {
+        number: '03',
         title: 'Hotel customer value predictor',
         description: 'Performing regression and classification on a simulated dataset to predict customer value. This project has also been made production-ready with AzureML and Kubernetes.',
         tags: ['Simulated', 'Machine learning'],
         repository: 'https://github.com/williamplancke/mlops-project'
-      }
-    ]
-  },
-  {
-    id: 'strategy-simulation',
-    title: 'Strategy & simulation',
-    description: 'Strategy games provide vast simulated environments with rich data covering economies, warfare, populations, and more. Their detail and high-throughput data make them ideal environments for machine learning experiments.',
-    projects: [
-      {
-        number: '01',
-        title: 'EU4 Province Value Estimator',
-        description: 'Collection of province data from both the EU4 source code and real multiplayer save files to train a regression model on \'province value\' based on player behavior.',
-        tags: ['Europa Universalis 4', 'Data cleaning and preprocessing'],
-        repository: 'https://github.com/williamplancke/eu4-pve-collection-training'
-      }
+      },
     ]
   }
 ]
