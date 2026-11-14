@@ -25,7 +25,7 @@ const projectSections = [
         description: 'Performing regression and classification on a simulated dataset to predict customer value. This project has also been made production-ready with AzureML and Kubernetes.',
         tags: ['Simulated', 'Machine learning'],
         repository: 'https://github.com/williamplancke/mlops-project'
-      },
+      }
     ]
   }
 ]
