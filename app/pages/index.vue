@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { publishedPosts } from '~/data/posts'
+
 const projectSections = [
   {
     id: 'bachelors',
@@ -33,19 +35,7 @@ const projectSections = [
 
 <template>
   <div class="site-shell">
-    <header class="site-header page-width">
-      <a
-        class="wordmark"
-        href="#top"
-        aria-label="William Plancke, back to top"
-      >
-        WP<span class="wordmark-dot">.</span>
-      </a>
-
-      <nav aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-      </nav>
-    </header>
+    <SiteHeader />
 
     <main id="top">
       <section
@@ -127,11 +117,31 @@ const projectSections = [
           </section>
         </div>
       </section>
+      <section
+        id="blog"
+        class="page-width section-grid"
+        aria-labelledby="blog-title"
+      >
+        <h2
+          id="blog-title"
+          class="section-label"
+        >
+          02 / Blog
+        </h2>
+        <div class="section-content">
+          <div class="section-heading">
+            <h3>Beyond<br>the classroom.</h3>
+            <p>Tech &amp; Meet reflections, new perspectives and the making of this portfolio.</p>
+          </div>
+          <BlogPostList :posts="publishedPosts.slice(0, 3)" />
+          <NuxtLink
+            class="text-link blog-more"
+            to="/blog"
+          >Explore the blog <span aria-hidden="true">→</span></NuxtLink>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer page-width">
-      <p>© {{ new Date().getFullYear() }} William Plancke</p>
-      <a href="#top">Back to top ↑</a>
-    </footer>
+    <SiteFooter />
   </div>
 </template>

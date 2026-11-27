@@ -1,0 +1,40 @@
+// Copy this object into the posts array in app/data/posts.ts.
+// Replace every placeholder. Keep published: false until ready.
+{
+  slug: 'unique-session-slug',
+  title: 'Session title',
+  summary: 'One or two sentences introducing the session and my main takeaway.',
+  category: 'Tech & Meet',
+  published: false,
+  date: '2026-10-15', // Replace with the actual event date
+  event: {
+    speaker: 'Speaker name — organisation',
+    format: 'In person' // Use 'Online' for extra online sessions
+  },
+  photo: {
+    src: 'images/blog/unique-session-slug.jpg',
+    alt: 'Describe the real photo, including where I appear.',
+    caption: 'Me at the event — date. Photo credit if applicable.'
+  },
+  sections: [
+    {
+      heading: 'The session',
+      paragraphs: [
+        'Replace with the context: why I chose this session, who spoke and what it covered.'
+      ]
+    },
+    {
+      heading: 'What I learned',
+      paragraphs: [
+        'Replace with specific ideas, examples or demonstrations from the talk. What was new or surprising? How does it connect to my studies?',
+        'Replace with my critical reflection: what convinced me, what do I question and why?'
+      ]
+    },
+    {
+      heading: 'Networking and next steps',
+      paragraphs: [
+        'Replace with an honest account of conversations or questions, if any, and what I will apply or explore next.'
+      ]
+    }
+  ]
+},

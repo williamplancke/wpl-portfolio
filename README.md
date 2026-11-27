@@ -1,60 +1,46 @@
-# Nuxt Starter Template
+# William Plancke — Portfolio
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+Nuxt 4 / Vue portfolio with projects, an About page and a Professional Networking blog. Posts are stored in TypeScript; no CMS, database or additional dependencies are required.
 
-Use this template to get started with [Nuxt UI](https://ui.nuxt.com) quickly.
+## Development
 
-- [Live demo](https://starter-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
-
-<a href="https://starter-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
-    <img alt="Nuxt Starter Template" src="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
-  </picture>
-</a>
-
-> The starter template for Vue is on https://github.com/nuxt-ui-templates/starter-vue.
-
-## Quick Start
-
-```bash [Terminal]
-npm create nuxt@latest -- -t github:nuxt-ui-templates/starter
-```
-
-## Deploy your own
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=starter&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fstarter&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fstarter-dark.png&demo-url=https%3A%2F%2Fstarter-template.nuxt.dev%2F&demo-title=Nuxt%20Starter%20Template&demo-description=A%20minimal%20template%20to%20get%20started%20with%20Nuxt%20UI.)
-
-## Setup
-
-Make sure to install the dependencies:
-
-```bash
+```sh
 pnpm install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
 pnpm dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
+pnpm lint
+pnpm typecheck
 pnpm build
 ```
 
-Locally preview production build:
+## Add a Tech & Meet reflection
 
-```bash
-pnpm preview
+1. Copy the object from [`docs/session-template.txt`](docs/session-template.txt) into the `posts` array in [`app/data/posts.ts`](app/data/posts.ts).
+2. Give it a unique, URL-safe `slug` (lowercase letters, numbers and hyphens). Replace the title, summary, date, speaker and text. The main blog page notes that all sessions took place at Howest University; individual posts do not repeat the location. Use `YYYY-MM-DD` for the actual event date.
+3. Write **300–500 words** of reflection in `sections[].paragraphs`. Check the length in your editor before publishing; assignment requirements and word counts are not displayed on the public website.
+4. Put a real photograph of yourself at the event in `public/images/blog/`. Set `photo.src` to `images/blog/your-photo.jpg` (without `public/`). Add descriptive alt text and a caption. Photo URLs work with the GitHub Pages subdirectory as well as a root domain.
+5. Leave `published: false` while drafting. Set it to `true` when ready. Preview `/blog` and `/blog/your-slug`, then commit and push to `main`.
+
+Published posts automatically appear on the blog and the latest three appear on the homepage. Drafts have no public page, but their source is **not private** if the repository is public. Text is rendered as plain text, not Markdown or HTML. Use separate strings for separate paragraphs; use double-quoted strings or escape apostrophes where needed.
+
+### Assignment checklist
+
+- At least **4 physical events** during September 2026–May 2027 (first sit), or through August 2027 (second sit).
+- Each reflection needs 300–500 words and a real photo of you with the speaker or in the venue.
+- Online sessions may be documented with `format: 'Online'`, but do not count toward the minimum.
+- Ask the module coordinator by email beforehand about relevance for events during an overseas internship.
+- Track the number of qualifying events yourself and check word count, photographic evidence, relevance and deadlines before publishing. The public blog does not display assignment requirements or progress.
+- No sessions are pre-filled: add only events you actually attended.
+
+The About page is at `/about`. The required website-build post is at `/blog/how-i-built-this-portfolio`; update its hosting/domain section if your setup changes.
+
+## Publishing
+
+`.github/workflows/deploy-pages.yml` generates a static site and deploys it to GitHub Pages on pushes to `main`. Enable GitHub Pages with **GitHub Actions** as its source in repository settings. The workflow sets `NUXT_APP_BASE_URL=/wpl-portfolio/`; change it if the repository path changes, or use `/` for a root/custom domain.
+
+Nuxt crawls the homepage links during prerendering to generate the blog index, published article routes and About page. To check the same static build locally:
+
+```sh
+NUXT_APP_BASE_URL=/wpl-portfolio/ pnpm exec nuxt build --preset github_pages
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Find the public URL in GitHub **Settings → Pages**, verify all links and photos there, and use that URL for submission. A registered custom domain is optional; this repository does not establish that one has been purchased through Combell or Academic Software.
