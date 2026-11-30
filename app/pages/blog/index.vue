@@ -23,7 +23,7 @@ const hasSessionPosts = publishedPosts.some(post => post.category === 'Tech & Me
         Beyond the<br>classroom.
       </h1>
       <p class="page-intro">
-        Reflections on Tech &amp; Meet sessions: what I learned, who I met and what I’ll take into my work. All sessions took place at Howest University.
+        Reflections on tech talks, meetups and hackathons: what I learned, who I met and what I’ll take into my work.
       </p>
 
       <section aria-labelledby="posts-title">

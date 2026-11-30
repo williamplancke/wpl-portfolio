@@ -2,11 +2,17 @@ export interface BlogPost {
   slug: string
   title: string
   summary: string
-  category: 'Tech & Meet' | 'Behind the website'
+  category: 'Tech & Meet' | 'Hackathon' | 'Behind the website'
   published: boolean
   date?: string // YYYY-MM-DD; the event date for session reflections
   event?: {
-    speaker: string
+    speaker?: string
+    name?: string
+    location?: string
+    challenge?: string
+    team?: string
+    teammate?: string
+    techStack?: string[]
     format: 'In person' | 'Online'
   }
   photo?: {
@@ -23,6 +29,57 @@ export interface BlogPost {
 // Add posts here. Copy docs/session-template.txt to get started.
 // Drafts (published: false) are excluded from all public pages.
 export const posts: BlogPost[] = [
+  {
+    slug: 'hack-the-future-2026-crisis-in-oakhaven',
+    title: 'Hack the Future 2026: Crisis in Oakhaven',
+    summary: 'Taking on Crisis in Oakhaven in Antwerp with Bradley Velle as team IEnumerables: a full-stack challenge, fierce competition and great company.',
+    category: 'Hackathon',
+    published: true,
+    date: '2026-11-24',
+    event: {
+      name: 'Hack the Future 2026',
+      location: 'Antwerp',
+      challenge: 'Crisis in Oakhaven',
+      team: 'IEnumerables',
+      teammate: 'Bradley Velle',
+      techStack: ['Node.js', 'TypeScript', 'AI-assisted development', 'Docker'],
+      format: 'In person'
+    },
+    photo: {
+      src: 'images/blog/hack-the-future-2026.jpg',
+      alt: 'A group of hackathon attendees gathered around a table with drinks and pastries.',
+      caption: 'Great company at Hack the Future in Antwerp.'
+    },
+    sections: [
+      {
+        heading: 'An impressive setting for a challenge',
+        paragraphs: [
+          'On 24 November 2026, I attended Hack the Future 2026 in Antwerp. Bradley Velle and I took part as team IEnumerables, tackling the challenge Crisis in Oakhaven. The organisation immediately stood out to me: professional, impressive and a fitting setting for a day of competitive development.',
+          'The competition was fierce, and the company made the experience especially enjoyable. Being surrounded by people taking on their own challenges added to the atmosphere, and sharing the day with Bradley made it even better.'
+        ]
+      },
+      {
+        heading: 'A nice change of pace',
+        paragraphs: [
+          'As an AI student, I enjoyed the variation that Crisis in Oakhaven offered. The challenge centred on full-stack development, making it a nice change of pace from my usual studies and a chance to put a different set of skills to use.',
+          'Our stack brought together Node.js, TypeScript, AI-assisted development and Docker. It was enjoyable to work with these tools on a full-stack challenge, with AI supporting the development process rather than being the main subject of the project.'
+        ]
+      },
+      {
+        heading: 'Taking it on together',
+        paragraphs: [
+          'Working with Bradley was the highlight of the hackathon. He performed brilliantly, and taking on the challenge together was both fun and fulfilling.',
+          'It was also a chance for us to bond. Sharing a demanding challenge gave us more than a technical exercise; it gave us an experience to look back on together. That sense of connection mattered just as much to me as the development work.'
+        ]
+      },
+      {
+        heading: 'What I take away',
+        paragraphs: [
+          'What stayed with me most was the combination of an impressively organised event, strong competition and great teamwork. The full-stack focus was a welcome variation on my AI studies, and sharing the experience with Bradley made it especially rewarding.'
+        ]
+      }
+    ]
+  },
   {
     slug: 'threat-modeling-where-ai-meets-ot',
     title: 'Threat modeling where AI meets OT',

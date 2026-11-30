@@ -5,7 +5,7 @@ useHead({
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
     { name: 'theme-color', content: '#f3f1ea' }
   ],
-  link: [{ rel: 'icon', href: '/favicon.ico' }]
+  link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
 })
 
 const title = 'William Plancke — Data Scientist'
