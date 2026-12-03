@@ -30,6 +30,53 @@ export interface BlogPost {
 // Drafts (published: false) are excluded from all public pages.
 export const posts: BlogPost[] = [
   {
+    slug: 'ot-security-of-critical-infrastructure',
+    title: 'OT security: protecting the systems we depend on',
+    summary: 'Nick Foulon and Tijl Deneut on real attack paths, industrial cyber defence and the physical consequences of compromised OT systems.',
+    category: 'Tech & Meet',
+    published: true,
+    date: '2026-12-01',
+    event: {
+      name: 'OT Security of Critical Infrastructure',
+      speaker: 'Nick Foulon — NVISO Security; Tijl Deneut — e-BO Enterprises',
+      format: 'In person'
+    },
+    photo: {
+      src: 'images/blog/ot-security-critical-infrastructure.jpeg',
+      alt: 'A speaker addressing an audience beside a projected slide about the Active Cyber Defense Cycle for ICS and OT operations.',
+      caption: 'The Active Cyber Defense Cycle: connecting threat intelligence, monitoring and incident response to resilient industrial operations.'
+    },
+    sections: [
+      {
+        heading: 'When a cyberattack reaches the physical world',
+        paragraphs: [
+          'On 1 December, I attended the Tech & Meet evening on OT Security of Critical Infrastructure. Operational technology controls physical processes, from energy production to chemical plants. The session made clear why protecting these systems is different from securing an ordinary application: a cyberattack can interrupt essential services or affect equipment, not just compromise data.',
+          'As industrial environments connect to digital networks, cloud services and remote access platforms, their security depends on understanding those connections. For me, the central question was not simply whether a system is protected, but which routes could still lead an attacker to the process it controls.'
+        ]
+      },
+      {
+        heading: 'Reconstructing the attack in Poland',
+        paragraphs: [
+          'Nick Foulon, Senior OT Analyst at NVISO Security, examined the coordinated attacks against Polish energy infrastructure on 29 December 2025, drawing on the Polish CERT incident report. The targets included wind and solar farms, a manufacturing company and a combined heat and power plant supplying heat to nearly half a million customers.',
+          'His analysis followed how attackers shut down a steam turbine and a water treatment system, and how investigators reconstructed the attack path. The private APN used to reach the OT network particularly stood out. My takeaway was that a connection described as private should not automatically be treated as trustworthy. Its access controls and place in the wider network still need scrutiny.'
+        ]
+      },
+      {
+        heading: 'From incident analysis to defence',
+        paragraphs: [
+          'Tijl Deneut, Solutions Architect at e-BO Enterprises and guest professor at Howest and Ghent University, complemented that real-world case with a simulated cyberattack on a chemical plant. This connected the discussion of attack paths to the practical challenge of defending systems that control an industrial process.',
+          'The Active Cyber Defense Cycle shown in my photo provided a useful framework: threat intelligence, network security monitoring, incident response and adapting the environment belong together. I found that continuous approach more convincing than treating security as a one-time configuration exercise.'
+        ]
+      },
+      {
+        heading: 'What I take into my own work',
+        paragraphs: [
+          'This evening reinforced the importance of mapping connections and questioning trust assumptions. In my own projects, especially when connecting AI or software services to external systems, I want to examine access paths, limit permissions and consider how failures would be detected. The consequences depend on the environment, but the habit carries over: understand what a system can affect before deciding how to secure it.'
+        ]
+      }
+    ]
+  },
+  {
     slug: 'hack-the-future-2026-crisis-in-oakhaven',
     title: 'Hack the Future 2026: Crisis in Oakhaven',
     summary: 'Taking on Crisis in Oakhaven in Antwerp with Bradley Velle as team IEnumerables: a full-stack challenge, fierce competition and great company.',
