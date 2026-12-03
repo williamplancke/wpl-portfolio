@@ -55,13 +55,27 @@ useSeoMeta({
             v-if="post.event"
             class="event-details"
           >
-            <div v-if="post.event.name"><dt>Event</dt><dd>{{ post.event.name }}</dd></div>
-            <div v-if="post.event.speaker"><dt>Speaker</dt><dd>{{ post.event.speaker }}</dd></div>
-            <div v-if="post.event.location"><dt>Location</dt><dd>{{ post.event.location }}</dd></div>
-            <div v-if="post.event.challenge"><dt>Challenge</dt><dd>{{ post.event.challenge }}</dd></div>
-            <div v-if="post.event.team"><dt>Team</dt><dd>{{ post.event.team }}</dd></div>
-            <div v-if="post.event.teammate"><dt>Teammate</dt><dd>{{ post.event.teammate }}</dd></div>
-            <div v-if="post.event.techStack?.length"><dt>Tech stack</dt><dd>{{ post.event.techStack.join(', ') }}</dd></div>
+            <div v-if="post.event.name">
+              <dt>Event</dt><dd>{{ post.event.name }}</dd>
+            </div>
+            <div v-if="post.event.speaker">
+              <dt>Speaker</dt><dd>{{ post.event.speaker }}</dd>
+            </div>
+            <div v-if="post.event.location">
+              <dt>Location</dt><dd>{{ post.event.location }}</dd>
+            </div>
+            <div v-if="post.event.challenge">
+              <dt>Challenge</dt><dd>{{ post.event.challenge }}</dd>
+            </div>
+            <div v-if="post.event.team">
+              <dt>Team</dt><dd>{{ post.event.team }}</dd>
+            </div>
+            <div v-if="post.event.teammate">
+              <dt>Teammate</dt><dd>{{ post.event.teammate }}</dd>
+            </div>
+            <div v-if="post.event.techStack?.length">
+              <dt>Tech stack</dt><dd>{{ post.event.techStack.join(', ') }}</dd>
+            </div>
             <div><dt>Attendance</dt><dd>{{ post.event.format }}</dd></div>
           </dl>
         </header>
